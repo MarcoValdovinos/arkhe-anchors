@@ -1,0 +1,1 @@
+{"anchor_branch":"main","anchor_repo":"MarcoValdovinos/arkhe-anchors","anchored_at":"2026-12-31T00:40:52Z","artifact_sha256":"8938146812bbef55413521d5cd0bb2afbaa550284ec54c01f4b57266d25d0e60","meta":{"kind":"workflow-chain","sealed":"2026-12-31","version":"1.0.0","workflow":"deploy/pr-42"},"schema":"arkhe-anchor/v1"}
